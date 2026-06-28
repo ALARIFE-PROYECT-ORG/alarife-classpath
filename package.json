@@ -1,0 +1,51 @@
+{
+  "name": "@alarife/classpath",
+  "description": "It is a tool that generates a map of classes, interfaces, and parameters.",
+  "version": "0.1.0",
+  "author": "Soria Garcia Jose Eduardo <alarifeproyect@gmail.com>",
+  "license": "Apache-2.0",
+  "private": false,
+  "type": "commonjs",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "files": [
+    "lib/**/*"
+  ],
+  "exports": {
+    ".": {
+      "import": "./lib/index.js",
+      "require": "./lib/index.js",
+      "types": "./lib/index.d.ts"
+    }
+  },
+  "typesVersions": {
+    "*": {
+      ".": [
+        "./lib/index.d.ts"
+      ]
+    }
+  },
+  "keywords": [
+    "alarife"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ALARIFE-PROYECT/alarife-classpath.git"
+  },
+  "homepage": "https://github.com/ALARIFE-PROYECT/alarife-classpath#readme",
+  "bugs": {
+    "url": "https://github.com/ALARIFE-PROYECT/alarife-classpath/issues"
+  },
+  "scripts": {
+    "build": "npx tsc --project tsconfig.build.json",
+    "test": "npx tsc --project tsconfig.test.json && node --test \"dist/test/**/*.test.js\""
+  },
+  "dependencies": {
+    "ts-morph": "^28.0.0",
+    "tslib": "~2.8"
+  },
+  "devDependencies": {
+    "@types/node": "~24",
+    "typescript": "~6.0"
+  }
+}
